@@ -5,6 +5,6 @@ RustyWP core CMS lives in [rustywp/rustywp](https://github.com/rustywp/rustywp) 
 This repo is the optional migration tool: scan first, convert when ready.
 
 - `scanner/` — compatibility scanner (score before you switch)
-- `converter/` — coming: theme/plugin conversion with parity tests
+- `converter/` — WP2Rust converter v1: backup/site/theme/plugin in, RustyWP bundle + report out
 
 Try the free public scan: https://rustywp.com
